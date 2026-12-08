@@ -2,7 +2,7 @@
 
 RegulaRotulo
 
-Sistema de apoio à análise de rótulos de produtos alimentícios
+Sistema de apoio à análise de rótulos de produtos de origem animal.
 
 O RegulaRotulo é um projeto acadêmico desenvolvido durante o primeiro semestre do curso de Inteligência Artificial do SENAI Fatesg.
 
