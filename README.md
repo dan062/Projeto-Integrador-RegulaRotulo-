@@ -15,7 +15,7 @@ Nosso objetivo é reunir essas informações em um único ambiente, tornando o p
 Equipe de desenvolvimento
 
 - Daniel Carlos Rodrigues de Souza
-- Isabela Cristina Morais
+- Isabela Cristina Pereira de Morais
 - Lucas Pereira de Carvalho
 - Salatiel Simões de Lima
 - Silvestre Vieira Lima
